@@ -29,7 +29,7 @@
 - 🌱 Deepening my skills in **Microservices**, **REST API design**, and **cloud-ready architectures**
 - 🎓 Bachelor's in Computer Science from Tuljaram Chaturchand College, Baramati
 - 📄 Certified in **Software Engineering (Electronic Arts)** and **Cyber Security (Microsoft)**
-- ⚡ Fun fact: I like turning ideas into working products end-to-end — frontend to database
+- ⚡ Fun fact: I like turning ideas into working products end-to-end — frontend to database.
 
 ---
 
